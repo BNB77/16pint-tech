@@ -890,5 +890,21 @@ img {
   font-size: 1.8rem;
   font-weight: 700;
   color: var(--color-primary);
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.calc__call {
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.calc__phone {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.calc__phone:hover {
+  text-decoration: underline;
 }
